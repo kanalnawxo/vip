@@ -1,0 +1,14 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="" tvg-name=" ڕیکلام" tvg-logo="https://i.postimg.cc/gkTF5PGP/reklam.png" group-title="LOCAL", ڕیکلام
+https://www.image2url.com/r2/default/videos/1784109847654-2ea1c3af-d773-41de-b024-02aadd1dce0a.mp4
+#EXTINF:-1 tvg-id="" tvg-name=" KANALI 21 TV" tvg-logo="https://i.postimg.cc/7hfWwSqd/21-jzeer.png" group-title="LOCAL", KANALI 21 TV
+http://k21hd.mypsx.net:40/live/KANALI/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="KURD: NRT HD" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/NRTHD.png" group-title="LOCAL",NRT HD
+https://hlspackager.akamaized.net/live/DB/NRT_HD/HLS/NRT_HD-avc1_2500000=10002,mp4a_128000=20000.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SAUDI AL QURAN HD" tvg-logo="https://i.postimg.cc/hjcXjgCj/Al-Qurran-removebg-preview.png" group-title="LOCAL",SAUDI AL QURAN HD
+http://mgtv.mom:80/live/ash447890640844b/ash8715416484/459467.ts
+#EXTINF:-1 tvg-id="" tvg-name="SAUDI SUNNAH HD" tvg-logo="https://i.postimg.cc/zDdyJsTV/Al-Sunnah-removebg-preview.png" group-title="LOCAL",SAUDI SUNNAH HD
+http://mitvpro.online:88/OcMTMfuFj1cuRMh/PvMMAbzCCpCPmGF/627819
+#EXTINF:-1 tvg-id="" tvg-name="NRT 4 HD" tvg-logo="https://i.postimg.cc/NMjQS0J5/NRT4-removebg-preview.png" group-title="LOCAL",NRT 4 HD
+http://cli2345.live:2082/live/59979526/23928915/180162.ts
